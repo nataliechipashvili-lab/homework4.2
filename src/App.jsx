@@ -23,7 +23,7 @@ function App() {
 
       <TodoApp dark={dark} />
       <Counter />
-      <Card
+      <UserCard
         title="მთები"
         image="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg/1280px-Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg"
         description="მთები ბუნების ერთ-ერთი ყველაზე ულამაზესი ნაწილია."
