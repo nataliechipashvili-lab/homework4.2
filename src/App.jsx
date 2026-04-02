@@ -1,8 +1,8 @@
 import { useState } from "react";
 import './App.css';
-import TodoApp from './components/todoapp';
+import TodoApp from './components/TodoApp';
 import Counter from "./components/Counter";
-import Card from "./components/UserCard";
+import UserCard from "./components/UserCard";
 
 function App() {
   const [dark, setDark] = useState(false);
